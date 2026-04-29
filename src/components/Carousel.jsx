@@ -10,7 +10,7 @@ export default function Carousel() {
         <div className="carousel-item active">
           <img src="hero1.jpg" className="d-block w-100" alt="Indian doctor consultation" />
           <div className="carousel-caption">
-            <h2>MedSetu — India’s Healthcare Bridge</h2>
+            <h2>MedSetu — India's Healthcare Bridge</h2>
             <p>Connecting patients and trusted doctors across every city.</p>
           </div>
         </div>
